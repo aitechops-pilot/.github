@@ -1,2 +1,3 @@
 # .github
-Organization profile for As-Sunnah Skill Development Institute.
+
+Organization profile. The page shown on the organization overview is in `profile/README.md`.
