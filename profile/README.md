@@ -1,12 +1,8 @@
 <div align="center">
 
-# As-Sunnah Skill Development Institute
-
-**AI Powered Web Development and Business Automation**
+# AI Powered Web Development and Business Automation
 
 Where our students' projects are assigned, built, reviewed and shown.
-
-[Website](https://assunnahskill.edu.bd/)
 
 </div>
 
