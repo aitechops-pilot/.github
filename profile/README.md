@@ -1,22 +1,34 @@
+<div align="center">
+
 # As-Sunnah Skill Development Institute
 
-This is where our students' projects are assigned, built, reviewed and shown. Every batch has its own space here, and every project has its own repository.
+**AI Powered Web Development and Business Automation**
 
-## Students
+Where our students' projects are assigned, built, reviewed and shown.
 
-1. Accept the invitation to this organization. It comes by email when your batch starts.
-2. Open your batch's space. It is the repository named `batch-` and your batch number, such as `batch-2`.
-3. On an assignment there, comment `/start`. You get your own repository for that project.
-4. Build the project in it, then submit it with the **Submit a project** form in your batch's space.
+[Website](https://assunnahskill.edu.bd/)
 
-The README in your batch's space explains each step, what happens during review, and what the labels on your submission mean.
+</div>
 
-## Teachers
+---
 
-A lead adds you to the batches you teach. The list of batches is in `BATCHES.md` in the `batch-control` repository. The teacher quick start in any batch space covers posting an assignment, reviewing, and giving final approval and marks.
+## Batches
+
+Each batch has its own private space, named `batch-` and its number, such as `batch-2`. Only that batch's students and the trainers can see it.
+
+## For students
+
+1. **Join.** Accept the invitation to this organization. It comes by email.
+2. **Open your batch.** Go to the repository for your batch, such as `batch-2`.
+3. **Start a project.** On an assignment, comment `/start`. You get your own repository.
+4. **Submit.** When it is ready, use the **Submit a project** form in your batch's space.
+
+The README in your batch's space explains every step and what each label on your submission means.
+
+## For teachers
+
+A lead adds you to the batches you teach. The teacher quick start in each batch space covers posting an assignment, reviewing, and giving final approval and marks.
 
 ## Student work
 
-Approved public projects stay in this organization, each as its own repository, tagged with its batch and assignment. Search the repositories for the topic `student-project` to see them all.
-
-Website: [assunnahskill.edu.bd](https://assunnahskill.edu.bd/)
+Approved public projects stay in this organization, each in its own repository. Search the repositories for the topic `student-project` to see them all.
