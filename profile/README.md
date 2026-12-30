@@ -1,30 +1,44 @@
-<div align="center">
+<p align="center">
+  <a href="https://assunnahskill.edu.bd/">
+    <img src="./banner.svg" width="100%" alt="As-Sunnah Skill Development Institute — দক্ষতাই হোক আপনার শক্তি">
+  </a>
+</p>
 
-# AI Powered Web Development and Business Automation
+<h1 align="center">AI Powered Web Development<br>and Business Automation</h1>
 
-Where our students' projects are assigned, built, reviewed and shown.
+<p align="center">
+  Students use AI to build websites and automate business tasks.<br>
+  Teachers post assignments and review projects here on GitHub.
+</p>
 
-</div>
-
----
-
-## Batches
-
-Each batch has its own private space, named `batch-` and its number, such as `batch-2`. Only that batch's students and the trainers can see it.
+<p align="center">
+  <a href="https://github.com/orgs/aitechops-pilot/repositories?q=batch-"><strong>Find your batch</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/orgs/aitechops-pilot/repositories?q=topic%3Astudent-project"><strong>Student projects</strong></a>
+</p>
 
 ## For students
 
-1. **Join.** Accept the invitation to this organization. It comes by email.
-2. **Open your batch.** Go to the repository for your batch, such as `batch-2`.
-3. **Start a project.** On an assignment, comment `/start`. You get your own repository.
-4. **Submit.** When it is ready, use the **Submit a project** form in your batch's space.
+Each batch has a private repository. Only students and teachers in that batch can access it.
 
-The README in your batch's space explains every step and what each label on your submission means.
+1. **Join the organization.** Accept the invitation in your email.
+2. **Open your batch repository.** Look for `batch-` followed by your batch number, such as `batch-2`.
+3. **Start a project.** Comment `/start` on the assignment to get your own project repository.
+4. **Submit your work.** Go back to your batch repository and use the **Submit a project** form.
+
+> [!TIP]
+> Your batch README walks you through each step and explains what each submission label means.
 
 ## For teachers
 
-A lead adds you to the batches you teach. The teacher quick start in each batch space covers posting an assignment, reviewing, and giving final approval and marks.
+Your lead adds you to each batch you teach. Open the **Teacher quick start** in your batch repository to learn how to post assignments, review submissions, give final approval, and award marks.
 
-## Student work
+## Public student projects
 
-Approved public projects stay in this organization, each in its own repository. Search the repositories for the topic `student-project` to see them all.
+Each approved public project has its own repository in this organization. [Browse projects tagged `student-project`](https://github.com/orgs/aitechops-pilot/repositories?q=topic%3Astudent-project).
+
+---
+
+<p align="center">
+  <a href="https://assunnahskill.edu.bd/">As-Sunnah Skill Development Institute</a>
+</p>
